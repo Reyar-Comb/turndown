@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+*.swp
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+
+# Rust / Cargo
+df-bridge/target/
+df-bridge/Cargo.lock
+
+# Release artifacts & models
+dist/
+*.dmg
+*.onnx

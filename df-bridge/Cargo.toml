@@ -1,0 +1,18 @@
+[package]
+name = "df-bridge"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "df_bridge"
+crate-type = ["staticlib"]
+
+[dependencies]
+deep-filter-rt = "0.2.0"
+ndarray = "0.17"
+num-complex = "0.4"
+realfft = "3.5"
+ort = "2.0.0-rc.15"
+
+[profile.release]
+opt-level = 3
